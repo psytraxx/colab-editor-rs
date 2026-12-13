@@ -1,8 +1,4 @@
-# CLAUDE.md
-
-Guidance for Claude Code when working in this repository.
-
-## Project
+# colab-editor-rs
 
 Collaborative rich-text editor: Rust/WASM client (Yew) synced through a Cloudflare Worker
 relay (Durable Object) using Automerge CRDT. See [README.md](README.md) for architecture
@@ -22,14 +18,4 @@ to allow one (and if so, scope the `#[allow(...)]` as narrowly as possible with 
 explaining why).
 
 ## Changelog
-
-Keep [CHANGELOG.md](CHANGELOG.md) up to date. Rules:
-
-- **Date-based, not version-based** — this project doesn't cut releases, so entries are
-  grouped by date (`## YYYY-MM-DD`), not version numbers.
-- **What, not how** — each entry is one line describing the user-visible or architecturally
-  significant change (e.g. "Replaced TinyMCE with ProseMirror for rich-text editing").
-  Do not describe implementation details, file names, or line counts — that's what git
-  history and diffs are for.
-- Add an entry whenever you land a change worth remembering: new features, architecture
-  changes, dependency swaps, removed functionality. Skip pure formatting/typo fixes.
+Date-based (`## YYYY-MM-DD`), one line per user-visible or architectural change (features, dependency swaps, removals). Skip formatting and typo fixes.
