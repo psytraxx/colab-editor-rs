@@ -12,5 +12,7 @@
 		"group:allNonMajor",
 		"group:allDigest"
 	],
-	"dependencyDashboard": true
+	"dependencyDashboard": {
+		"enabled": true
+	}
 }
